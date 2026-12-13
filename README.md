@@ -1,24 +1,28 @@
-# Hi, I’m Anand 👋
+# 👋 Hi, I’m Anand
 
-Java backend engineer with 2+ years of experience building backend services at Zoho. I enjoy turning practical problems into reliable software and learning how systems behave in production.
+### ☕ Java Backend Engineer · Zoho
 
-## Focus areas
+I build backend services and enjoy making software dependable, understandable, and useful. I have 2+ years of experience at Zoho and keep learning by working through real engineering problems.
 
-- Java and backend service development
-- REST APIs, data modeling, and PostgreSQL
-- Authentication, OAuth, and secure integrations
-- System design, reliability, and distributed systems
-- Cloud, containers, and CI/CD
+---
 
-## Currently learning
+## 🧭 Engineering focus
 
-I’m strengthening my skills in Kubernetes, Terraform, AWS, Jenkins, and system design through hands-on projects and engineering scenarios.
+- **☕ Backend:** Java, service development, and REST APIs
+- **🗃️ Data:** PostgreSQL and data modeling
+- **🔐 Security:** Authentication, OAuth, and secure integrations
+- **🏗️ Systems:** System design, reliability, and distributed systems
+- **⚙️ Delivery:** Cloud, containers, and CI/CD
 
-## How I approach engineering
+## 🌱 Learning by building
 
-I value clear interfaces, useful tests, operational visibility, and documenting the trade-offs behind a design. I’m especially interested in backend and platform engineering roles where I can build dependable products and keep growing as an engineer.
+Currently deepening my practical knowledge of **Kubernetes, Terraform, AWS, Jenkins, and system design** through hands-on projects and engineering scenarios.
 
-## Open to
+## 🛠️ How I approach engineering
+
+I value clear interfaces, useful tests, operational visibility, and honest trade-offs. I like understanding how a system behaves in production—not just how it works on the happy path.
+
+## 🤝 Open to
 
 - Backend and software engineering opportunities
 - Practical open-source collaboration
